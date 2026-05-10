@@ -1,0 +1,522 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    scroll-behavior: smooth;
+    font-family: "Poppins";
+}
+
+:root {
+    --bg-color: #080808;
+    --second-bg-color: #101010;
+    --text-color: white;
+    --main-color: #ea580c;
+}
+
+html {
+    font-size: 60%;
+    overflow-x: hidden;
+}
+body {
+    background: var(--bg-color);
+    color: var(--text-color);
+}
+
+.header {
+
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 2rem 9%; /* Ajuste le padding pour bien espacer les bords */
+    background: rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(10px);
+    display: flex;
+    justify-content: space-between; /* Pousse Abdallah à gauche et le message à droite */
+    align-items: center;
+    z-index: 100;
+}
+
+#menu-icon {
+    font-size: 3.5rem;
+    color: var(--main-color);
+    display: none;
+}
+
+.logo {
+    font-size: 3rem;
+    color: var(--text-color);
+    font-weight: 800;
+    cursor: pointer;
+    transition: 0.3s ease-in-out;
+}
+.logo:hover {
+    transform: scale(1.1);
+}
+
+span {
+    background: linear-gradient(
+        270deg,
+        #DF8908 10%,
+        #ff1d15 100%
+    );
+    background-clip: text;
+    color: transparent;
+}
+.navbar a {
+    font-size: 1.8rem;
+    color: var(--text-color);
+    font-weight: 500;
+    margin-left: 4rem;
+    transition: .3s;
+    text-decoration: #080808 solid 3px;
+}
+.navbar a:hover{
+    color: var(--main-color);
+    border-bottom: 3px solid var(--main-color);
+}
+.gradient-btn{
+    font-size: 1.8rem;
+    padding: 1rem 2rem;
+    border-radius: 3rem;
+    background: linear-gradient(
+        270deg,
+        #DF8908 10%,
+        #ff1d15 100%
+    );
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: 0.3s ease-in-out;
+    color: white;
+    border: none;
+    text-wrap: nowrap;
+}
+section {
+    min-height: 100vh;
+    padding: 10rem 15%;
+}
+
+.home {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15rem;
+}
+
+.home {
+    display: flex;
+    justify-content: space-between; /* Pousse le contenu aux extrémités */
+    align-items: center;
+    padding: 0 9%;
+    min-height: 100vh;
+    gap: 5rem;
+}
+
+.home-content {
+    max-width: 600px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start; /* Aligne tout le texte et les boutons à gauche */
+    text-align: left;
+}
+
+.home-content h1 {
+    font-size: 5.6rem;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.home-content h3 {
+    font-size: 3.2rem;
+    font-weight: 700;
+    color: var(--main-color); /* Pour l'effet orange sur "inoubliable" */
+}
+
+.home-content p {
+    font-size: 1.6rem;
+    margin: 2rem 0 3rem;
+}
+
+.home-img img {
+    width: 32vw;
+    border-radius: 50%;
+    box-shadow: 0 0 25px var(--main-color);
+    transition: 0.4s ease-in-out;
+}
+
+.home-img img:hover {
+    box-shadow: 0 0 25px var(--main-color),
+                0 0 50px var(--main-color);
+}
+
+/* Conteneur des boutons */
+.btn-group {
+    display: flex; /* Aligne les boutons l'un à côté de l'autre */
+    gap: 2rem;     /* Espace entre les deux boutons */
+    margin-top: 3rem;
+}
+
+/* Style individuel des boutons */
+.btn {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 15rem;  /* Largeur fixe pour qu'ils soient identiques */
+    height: 5rem;  /* Hauteur fixe pour un bel arrondi */
+    background: var(--main-color);
+    border: .2rem solid var(--main-color);
+    border-radius: 4rem; /* Créer l'effet pillule/ovale */
+    box-shadow: 0 0 1rem var(--main-color);
+    font-size: 1.6rem;
+    color: var(--bg-color);
+    font-weight: 600;
+    letter-spacing: .1rem;
+    transition: .5s ease;
+    text-decoration: none;
+    white-space: nowrap; /* EMPÊCHE le texte de revenir à la ligne */
+}
+
+/* Le deuxième bouton (Témoignages) doit être vide à l'intérieur comme sur l'image */
+.btn:nth-child(2) {
+    background: transparent;
+    color: var(--main-color);
+}
+
+.btn:hover {
+    background: var(--main-color);
+    color: var(--bg-color);
+    box-shadow: none;
+}
+
+
+.about {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10rem;
+    background: var(--second-bg-color); /* Une couleur de fond légèrement différente */
+    padding: 10rem 9% 10rem;
+}
+
+.about-img img {
+    width: 35vw;
+    border-radius: 50%;
+    /* Optionnel : ajoute une bordure ou une ombre comme sur l'accueil */
+    border: .2rem solid var(--main-color);
+    box-shadow: 0 0 2rem var(--main-color);
+}
+
+.heading {
+    font-size: 4.5rem;
+    text-align: center;
+    margin-bottom: 5rem;
+}
+
+.about-content h2 {
+    text-align: left;
+    line-height: 1.2;
+}
+
+.about-content h3 {
+    font-size: 2.6rem;
+}
+
+.about-content p {
+    font-size: 1.6rem;
+    margin: 2rem 0 3rem;
+}
+/* Stylisation de la barre de défilement (Scrollbar) */
+::-webkit-scrollbar {
+    width: 12px;
+}
+
+::-webkit-scrollbar-thumb {
+    background-color: var(--main-color); /* Ton orange */
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background-color: var(--bg-color); /* Ton noir de fond */
+}
+.about {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 6rem; /* Espace entre l'image et ton texte */
+    padding: 10rem 9%;
+    background: var(--second-bg-color);
+}
+
+.about-content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start; /* Aligne tout (titre, sous-titre, paragraphe, bouton) à gauche */
+    text-align: left; /* Aligne le texte lui-même à gauche */
+    max-width: 600px; /* Empêche le texte de s'étaler trop */
+}
+
+.about-content h2 {
+    font-size: 4.5rem;
+    line-height: 1.2;
+    margin-bottom: 1rem; /* Rapproche le titre du sous-titre */
+}
+
+.about-content h3 {
+    font-size: 2.6rem;
+    margin-bottom: 1.5rem; /* Rapproche le sous-titre du paragraphe */
+}
+
+.about-content p {
+    font-size: 1.6rem;
+    margin-bottom: 2.5rem; /* Espace juste avant le bouton */
+    line-height: 1.6;
+}
+
+.services {
+    background-color: var(--bg-color);
+}
+
+.services-container {
+    display: grid;
+    /* Crée 3 colonnes égales qui s'adaptent à l'écran */
+    grid-template-columns: repeat(3, 1fr); 
+    align-items: center;
+    gap: 2.5rem;
+}
+
+.service-box {
+    background-color: var(--second-bg-color);
+    padding: 3rem 2rem 4rem;
+    border-radius: 2rem;
+    text-align: center;
+    border: .2rem solid var(--bg-color);
+    transition: .5s ease;
+}
+
+.service-box:hover {
+    border-color: var(--main-color);
+    transform: scale(1.02);
+}
+
+.service-info i {
+    font-size: 7rem;
+    color: var(--main-color);
+}
+
+
+.portfolio-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    align-items: center;
+    gap: 2.5rem;
+}
+
+.portfolio-box {
+    position: relative;
+    height: 450px; /* Un peu moins haut que tes service-box de 600px */
+    border-radius: 3rem;
+    box-shadow: 0 0 1rem var(--main-color);
+    overflow: hidden;
+    display: flex;
+}
+
+.portfolio-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Important : pour ne pas déformer les photos */
+    transition: .5s ease;
+}
+
+.portfolio-box:hover img {
+    transform: scale(1.1);
+}
+
+.portfolio-layer {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(rgba(0, 0, 0, .1), var(--main-color));
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    padding: 0 4rem;
+    transform: translateY(100%);
+    transition: .5s ease;
+}
+
+.portfolio-box:hover .portfolio-layer {
+    transform: translateY(0);
+}
+
+.portfolio-box .service-info {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(rgba(0,0,0,.1), var(--main-color));
+    transform: translateY(100%); /* Cache le texte en bas */
+    transition: .5s ease;
+}
+
+.portfolio-box:hover .service-info {
+    transform: translateY(0); /* Fait remonter le texte au survol */
+}
+.service-box p.translation {
+    font-style: italic;
+    font-size: 1.4rem;
+    color: var(--main-color);
+    margin-top: 1rem;
+}
+.services-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem; /* Espace entre les carrés */
+}
+
+.service-box {
+    flex: 2 2 30rem; /* Donne une base de largeur égale à chaque carré */
+    background: #323946; /* Ta couleur de fond sombre */
+    padding: 3rem 2rem 4rem;
+    border-radius: 2rem;
+    text-align: center;
+    border: .2rem solid transparent;
+    transition: .5s ease;
+}
+
+.service-box:hover {
+    border-color: #ff4a17; /* Ta couleur orange au survol */
+    transform: scale(1.02);
+}
+
+.contact h2 {
+    margin-bottom: 3rem;
+}
+
+.contact form {
+    max-width: 70rem;
+    margin: 1rem auto;
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.contact form .input-box {
+    display: flex;
+    justify-content:空间-between;
+    flex-wrap: wrap;
+}
+
+.contact form .input-box input,
+.contact form textarea {
+    width: 100%;
+    padding: 1.5rem;
+    font-size: 1.6rem;
+    color: var(--text-color);
+    background: var(--second-bg-color);
+    border-radius: .8rem;
+    margin: .7rem 0;
+}
+
+.contact form .input-box input {
+    width: 49%;
+}
+
+.contact form textarea {
+    resize: none;
+}
+
+.contact form .btn {
+    margin-top: 2rem;
+    cursor: pointer;
+}
+
+/* Media Query pour le menu mobile (vu sur ta capture) */
+@media (max-width: 1285px) {
+    #menu-icon {
+        display: block;
+    }
+
+    .navbar {
+        position: absolute;
+        top: 100%;
+        right: 0;
+        width: 50%;
+        padding: 1rem 3rem;
+        background: rgba(0, 0, 0, 0.8);
+        border-bottom-left-radius: 2rem;
+        border-left: 2px solid var(--main-color);
+        border-bottom: 2px solid var(--main-color);
+        display: none; /* À activer en JS */
+    }
+
+    .navbar a {
+        display: block;
+        font-size: 2rem;
+        margin: 3rem 0;
+    }
+}
+
+/* Style des boutons et du texte */
+.home-content p {
+    max-width: 500px;
+    line-height: 1.6;
+}
+
+.gradient-btn {
+    padding: 1rem 2.8rem;
+    background: var(--main-color);
+    color: var(--bg-color);
+    font-weight: 600;
+    border-radius: 4rem;
+    text-decoration: none;
+}
+
+.service-box p.translation {
+    font-style: italic;
+    font-size: 1.4rem;
+    color: var(--main-color);
+    margin-top: 1rem;
+    /* Style Général du Formulaire */
+.contact form {
+    max-width: 70rem;
+    margin: 1rem auto;
+    text-align: center;
+}
+
+.contact form .input-box {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+/* Media Queries (Responsive) */
+@media (max-width: 768px) {
+    .home {
+        flex-direction: column-reverse; /* L'image passe au-dessus du texte */
+    }
+
+    .home-content h1 {
+        font-size: 5rem;
+    }
+
+    .home-img img {
+        width: 70vw; /* Image plus grande sur mobile */
+        margin-top: 4rem;
+    }
+
+    .about {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
+    .contact form {
+        flex-direction: column;
+    }
+} b
+}
